@@ -1,6 +1,6 @@
 # GraphQL Bookmarks Service
 
-![CI](https://github.com/OWNER/REPO/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/vikkyfury/graphql-bookmarks-service/actions/workflows/ci.yml/badge.svg)
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 
 A backend-only GraphQL service for storing personal knowledge items (bookmarks) with tags and notes, backed by SQLite.
